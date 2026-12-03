@@ -1,6 +1,6 @@
 import type { RequestHandler } from './$types';
 
-const SITE = 'https://pastatrade101.com';
+const SITE = 'https://app.pastatrade101.com';
 
 // Public, indexable pages only.
 const PAGES: { path: string; changefreq: string; priority: string }[] = [

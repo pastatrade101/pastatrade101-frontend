@@ -19,8 +19,8 @@
     headline: r.title,
     datePublished: r.published_at ?? r.report_date,
     dateModified: r.published_at ?? r.report_date,
-    author: { '@type': 'Organization', name: 'Pastatrade', url: 'https://pastatrade101.com' },
-    publisher: { '@type': 'Organization', name: 'Pastatrade', logo: { '@type': 'ImageObject', url: 'https://pastatrade101.com/favicon.svg' } }
+    author: { '@type': 'Organization', name: 'Pastatrade', url: 'https://app.pastatrade101.com' },
+    publisher: { '@type': 'Organization', name: 'Pastatrade', logo: { '@type': 'ImageObject', url: 'https://app.pastatrade101.com/favicon.svg' } }
   });
 </script>
 

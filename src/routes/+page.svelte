@@ -27,7 +27,7 @@
 
   const reduceMotion = browser && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const SITE_URL = 'https://pastatrade101.com';
+  const SITE_URL = 'https://app.pastatrade101.com';
   const baseJsonLd = [
     { '@context': 'https://schema.org', '@type': 'Organization', name: 'Pastatrade', url: SITE_URL, logo: `${SITE_URL}/favicon.svg`, description: 'Crypto rotation intelligence — BTC risk, Alt/BTC strength, on-chain data, ecosystem rotation and social attention in one clear read.' },
     { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Pastatrade', url: SITE_URL },

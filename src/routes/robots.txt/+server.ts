@@ -1,6 +1,6 @@
 import type { RequestHandler } from './$types';
 
-const SITE = 'https://pastatrade101.com';
+const SITE = 'https://app.pastatrade101.com';
 
 // Crawl public marketing pages; keep the app + admin out of the index.
 export const prerender = true;
