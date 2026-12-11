@@ -24,7 +24,7 @@ export interface PrintSection {
 const esc = (s: string): string =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const MARK = `<svg viewBox="0 0 32 32" width="24" height="24" style="border-radius:6px"><rect width="32" height="32" rx="7" fill="#0b0e14"/><path d="M5 20 L12 13 L17 17 L27 7" fill="none" stroke="#37e0a6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="7" r="2.4" fill="#37e0a6"/></svg>`;
+const MARK = `<svg viewBox="0 0 32 32" width="24" height="24" style="border-radius:6px"><rect width="32" height="32" rx="7" fill="#12151B"/><g transform="translate(5 5) scale(.22)"><path fill="#F5F2EC" d="M50 0A50 50 0 0 1 100 50L86 50A36 36 0 0 0 50 14Z" /><path fill="#F5F2EC" d="M43 .493A50 50 0 0 1 57 .493V43H99.507A50 50 0 0 1 99.507 57H57V56.454L43 70.454Z" /><path fill="#F7931A" d="M50 100A50 50 0 0 1 0 50L14 50A36 36 0 0 0 50 86Z" /><path fill="#F7931A" d="M57 61.546L43 75.546V99.507A50 50 0 0 0 57 99.507Z" /></g></svg>`;
 
 export function openReportPdf(report: PrintReport, sections: PrintSection[]): void {
   const w = window.open('', '_blank', 'width=920,height=1200');

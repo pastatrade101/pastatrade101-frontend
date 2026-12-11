@@ -84,7 +84,7 @@
   <header class="hero-card">
     <div class="flex items-center justify-between gap-3">
       <div class="flex items-center gap-2">
-        <BrandMark class="h-5 w-5 text-mint" />
+        <BrandMark class="h-5 w-5 text-strong" />
         <div>
           <div class="text-sm font-semibold text-strong">Pasta<span class="text-mint">trade101</span></div>
           <div class="text-[10px] uppercase tracking-[0.14em] text-muted">Market Intelligence</div>

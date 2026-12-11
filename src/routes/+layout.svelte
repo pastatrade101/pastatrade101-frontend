@@ -75,7 +75,7 @@
           </button>
         {/if}
         <a href="/" class="flex items-center gap-2 font-semibold text-strong">
-          <BrandMark class="h-5 w-5 text-mint" />
+          <BrandMark class="h-5 w-5 text-strong" />
           Pasta<span class="text-mint">trade101</span>
         </a>
       </div>
@@ -240,7 +240,7 @@
       <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.6fr)_minmax(0,0.6fr)_minmax(0,1fr)] lg:gap-12">
         <div class="min-w-0">
           <a href="/" class="inline-flex items-center gap-2 text-base font-semibold text-strong">
-            <BrandMark class="h-5 w-5 text-mint" />
+            <BrandMark class="h-5 w-5 text-strong" />
             Pasta<span class="text-mint">trade101</span>
           </a>
           <p class="mt-3 max-w-md leading-relaxed">{$t('footer.brand.copy')}</p>

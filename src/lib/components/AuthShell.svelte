@@ -40,7 +40,7 @@
 
     <div class="relative z-10 flex flex-1 flex-col">
       <a href="/" class="flex items-center gap-2 text-lg font-semibold text-strong">
-        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-mint/15"><BrandMark class="h-5 w-5 text-mint" /></span>
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg border border-edge bg-panel"><BrandMark class="h-5 w-5 text-strong" /></span>
         Pasta<span class="text-mint">trade101</span>
       </a>
 
